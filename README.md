@@ -80,7 +80,6 @@ ecom_project/
 └── README.md
 ```
 
-The old `backend/` folder (FastAPI + separate train.py) has been superseded
-by this single Gradio app. The React dashboard (`ecom_dashboard.jsx`) is
-the in-chat demo version that runs in the browser — this is the local
+The React dashboard (`ecom_dashboard.jsx`) is
+the in-chat demo version that runs in the browser this is the local
 production version.
